@@ -2,7 +2,7 @@
 
 ¿A qué Spiderman quieres saltar?
 
-[Nicholas Hammond] (Nicholas)
+[Nicholas Hammond](Nicholas)
 
 [Tobey Maguire](Tobey)
 
