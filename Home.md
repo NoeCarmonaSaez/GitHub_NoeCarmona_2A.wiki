@@ -1,11 +1,12 @@
 # ¡Bienvenidos al Spiderverso!
 
+
 ¿A qué Spiderman quieres saltar?
 
-[Nicholas Hammond](Nicholas)
+ + [Nicholas Hammond](Nicholas)
 
-[Tobey Maguire](Tobey)
+ + [Tobey Maguire](Tobey)
 
-[Andrew Garfield](Andrew)
+ + [Andrew Garfield](Andrew)
 
-[Tom Holland](Tom)
+ + [Tom Holland](Tom)
